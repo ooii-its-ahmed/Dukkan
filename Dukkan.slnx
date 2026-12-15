@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="API.Dukkan/API.Dukkan.csproj" />
+  <Project Path="Application.Dukkan2/Application.Dukkan2.csproj" Id="a3688883-c902-428a-b6a3-aea0353ea32e" />
+  <Project Path="Domain.Dukkan2/Domain.Dukkan2.csproj" Id="e01a53a3-05b3-4002-b797-0b1399fdf238" />
+  <Project Path="Infrastructure.Dukkan2/Infrastructure.Dukkan2.csproj" Id="53e2a2ac-50f8-4058-a63a-6783a134df23" />
+</Solution>
