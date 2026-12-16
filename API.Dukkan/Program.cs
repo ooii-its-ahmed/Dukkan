@@ -1,5 +1,7 @@
-
+using Application.Dukkan2.Services;
+using Application.Dukkan2.Interfaces;
 using Infrastructure.Dukkan2.Data;
+using Infrastructure.Dukkan2.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace API.Dukkan
@@ -23,6 +25,9 @@ namespace API.Dukkan
             );
 
             var app = builder.Build();
+
+            builder.Services.AddScoped<IProductRepository, ProductRepository>();
+            builder.Services.AddScoped<IProductService, ProductService>();
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

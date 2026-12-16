@@ -8,7 +8,7 @@ using Application.Dukkan2.Mappings;
 
 namespace Application.Dukkan2.Services
 {
-    internal class ProductService : IProductService
+    public class ProductService : IProductService
     {
 
         public readonly IProductRepository _product;

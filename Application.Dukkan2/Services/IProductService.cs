@@ -7,7 +7,7 @@ using Domain.Dukkan2.Models.ProductModule;
 
 namespace Application.Dukkan2.Services
 {
-    internal interface IProductService
+    public interface IProductService
     {
         Task<IReadOnlyList<ProductDto>> GetAllAsync();
         Task<ProductDto?> GetByIdAsync(int id);
